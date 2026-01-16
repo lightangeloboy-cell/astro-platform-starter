@@ -1,19 +1,270 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
+import LighteningLayout from '../layouts/LighteningLayout.astro';
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
-</Layout>
+<LighteningLayout title="Lightening Studios | Max in Action">
+    <!-- Header WITH YOUR LOGO -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- Your Logo Here -->
+                <img src="https://lh3.googleusercontent.com/pw/AP1GczP6rSwH5jW1jJ5xQYgMxWUzFFGmIBE7R8qlYz3Y1BvQebUfLqek1Z8G4MmVrA0fRxXIDuD-jj8ny8rQt7TywTkP3k5N=w1920-h1080" alt="Lightening Studios Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#episodes">Episodes</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section WITH YOUR MAX PHOTO -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h2>MAX IN ACTION</h2>
+            <p>The official website for the explosive mini-series from Lightening Studios. Watch all episodes, get news, and join the superhero community.</p>
+            <a href="#episodes" class="cta-button">WATCH EPISODES <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="flames"></div>
+    </section>
+
+    <!-- Episodes Section - NOW WITH 10 EPISODES -->
+    <section class="episodes" id="episodes">
+        <div class="container">
+            <div class="section-title">
+                <h2>ALL EPISODES</h2>
+                <p>Watch every adventure of Max in Action. Season finale coming soon!</p>
+            </div>
+
+            <div class="episode-grid">
+                <!-- Episode 1 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 01</div>
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Max in Action Episode 1">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 1</h3>
+                        <p>Join Max on his first high-octane mission. Explosions, car chases, and fiery confrontations await in this series premiere.</p>
+                        <a href="https://youtu.be/-f5_ugdIOO8?si=G1DKNyaho6xQoULk" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 2 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 02</div>
+                        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1176&q=80" alt="Max in Action Episode 2">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 2</h3>
+                        <p>The adventure intensifies as Max faces new challenges and uncovers a deeper conspiracy.</p>
+                        <a href="https://youtu.be/3lxf3qtcH9k?si=mnUc0_z2HsaQvOSt" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 3 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 03</div>
+                        <img src="https://images.unsplash.com/photo-1531315630201-bb15abeb1653?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Max in Action Episode 3">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 3</h3>
+                        <p>Max descends into an underground complex to stop a terrorist plot. Dark tunnels and trap-filled corridors await.</p>
+                        <a href="https://youtu.be/qF1zQzUrpUE?si=RgsudPhn8gO882dB" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 4 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 04</div>
+                        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?ixlib=rb-4.0.3&auto=format&fit=crop&w=1194&q=80" alt="Max in Action Episode 4">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 4</h3>
+                        <p>The mission takes an unexpected turn. New allies and dangerous enemies emerge.</p>
+                        <a href="https://youtu.be/mJmN9Hx3j4o?si=T32H6tHtMbyXzbZ3" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 5 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 05</div>
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=1153&q=80" alt="Max in Action Episode 5">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 5</h3>
+                        <p>Mid-season climax! The stakes have never been higher as Max confronts the main antagonist.</p>
+                        <a href="https://youtu.be/iy-Ss4DH2s8?si=fo6S3Vb_obDJ6-rC" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 6 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 06</div>
+                        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1187&q=80" alt="Max in Action Episode 6">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 6</h3>
+                        <p>After a shocking reveal, Max must regroup and plan his next move carefully.</p>
+                        <a href="https://youtu.be/uEd7d48D3jY?si=wI7DfxltR7sAw9TX" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 7 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 07</div>
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1154&q=80" alt="Max in Action Episode 7">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 7</h3>
+                        <p>The final act begins. All pieces are in motion for the ultimate showdown.</p>
+                        <a href="https://youtu.be/acVb4QZ_Mmk?si=dJbUG_AIBFc5eo9w" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 8 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 08</div>
+                        <img src="https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?ixlib=rb-4.0.3&auto=format&fit=crop&w=1176&q=80" alt="Max in Action Episode 8">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 8</h3>
+                        <p>Penultimate episode! Tensions reach their peak in this action-packed chapter.</p>
+                        <a href="https://youtu.be/pIoTYfUM46E?si=F8ICiRzzRxJNEF3f" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 9 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number">EPISODE 09</div>
+                        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1156&q=80" alt="Max in Action Episode 9">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: Episode 9</h3>
+                        <p>The battle reaches its climax. The final confrontation is here.</p>
+                        <a href="https://youtu.be/Ote4v480VRo?si=lgf3xiBTTqJhYTza" class="watch-button" target="_blank">
+                            <i class="fab fa-youtube"></i> Watch Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Episode 10 - COMING SOON -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <div class="episode-number coming-soon">EPISODE 10</div>
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&auto=format&fit=crop&w=1074&q=80" alt="Coming Soon" style="filter: grayscale(70%);">
+                    </div>
+                    <div class="episode-content">
+                        <h3>Max in Action: The Finale</h3>
+                        <p>The epic series conclusion. All questions will be answered in this fiery finale. <strong>Coming Soon!</strong></p>
+                        <a class="watch-button coming-soon-btn">
+                            <i class="fas fa-clock"></i> Coming Soon
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YouTube Embed for Latest Episode -->
+            <div style="margin-top: 80px;">
+                <div class="section-title">
+                    <h2>WATCH THE FIRST EPISODE</h2>
+                    <p>Start the adventure right here</p>
+                </div>
+
+                <div class="youtube-embed">
+                    <iframe src="https://www.youtube.com/embed/-f5_ugdIOO8" title="Max in Action: Episode 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>ABOUT LIGHTENING STUDIOS</h2>
+                    <p>Hey everyone! I'm super excited to share my mini-series "Max in Action" with you, along with other fun content like:</p>
+                    <p><strong>Fan Theories - Superhero News - Trailers - ...and so much more!</strong></p>
+                    <p>If you love superheroes as much as I do, I'd really appreciate your support. Just hit that subscribe button on my YouTube channel to join the adventure!</p>
+                    <p>Thank you for being part of this journey. PEACE!</p>
+                    <a href="https://www.youtube.com/@Lightening-Studios" class="cta-button" target="_blank" style="margin-top:20px;">
+                        <i class="fab fa-youtube"></i> Visit Our YouTube Channel
+                    </a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?ixlib=rb-4.0.3&auto=format&fit=crop&w=1176&q=80" alt="Lightening Studios Behind the Scenes">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LIGHTENING STUDIOS</h3>
+                    <p>The home of "Max in Action" and your source for the best superhero content on YouTube. Subscribe for explosive episodes and news!</p>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@Lightening-Studios" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>QUICK LINKS</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 10px;"><a href="#home" style="color: #ccc; text-decoration: none;">Home</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#episodes" style="color: #ccc; text-decoration: none;">Episodes</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#about" style="color: #ccc; text-decoration: none;">About</a></li>
+                        <li style="margin-bottom: 10px;"><a href="https://www.youtube.com/@Lightening-Studios" style="color: #ccc; text-decoration: none;" target="_blank">YouTube</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>STAY UPDATED</h3>
+                    <p>Get notified when Episode 10 drops! Enter your email below.</p>
+                    <form style="margin-top: 15px;">
+                        <input type="email" placeholder="Your Email" style="padding: 10px; width: 100%; background-color: #222; border: 1px solid #333; color: white; border-radius: 5px; margin-bottom: 10px;">
+                        <button type="submit" style="background-color: #ff4400; color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: 600; cursor: pointer; width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Lightening Studios. All rights reserved. | "Max in Action" and all related content.</p>
+                <p style="margin-top: 5px; font-size: 0.8rem;">Logo and series images used with permission.</p>
+            </div>
+        </div>
+    </footer>
+</LighteningLayout>
